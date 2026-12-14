@@ -58,10 +58,10 @@ For PINT 4.0 (ARM), use the PINT 4.0 SDK in Docker, in this tree:
 - The SDK's `link` marks the program for NT 4.0.
 - ARM needs no source change.
 
-For Windows XP on ARM64, use Microsoft C for ARM64 with the kit of PiXPSP1 (a
-port of Windows XP SP1 to ARM64, for the Raspberry Pi 4 and QEMU; not public
-yet), which has XP's ARM64 headers, import libraries and msvcrt.dll. In this
-tree:
+For Windows XP on ARM64, use Microsoft C for ARM64 with the kit of
+[PiXPSP1](https://github.com/danifunker/PiXPSP1) (a port of Windows XP SP1 to
+ARM64, for the Raspberry Pi 4 and QEMU), which has XP's ARM64 headers, import
+libraries and msvcrt.dll. In this tree:
 
     nmake "CFLAGS=-nologo -c -MD -Ox -DWIN32 -DNDEBUG"
 
